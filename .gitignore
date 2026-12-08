@@ -1,0 +1,13 @@
+# Python virtual environment — never commit installed libraries
+.venv/
+
+# Compiled Python
+__pycache__/
+*.pyc
+
+# Local database — generated data, it does not belong in git
+data/
+
+# Obsolete: superseded by panel.py; points at the old `sales` table. Kept
+# locally but not published.
+src/forecast.py
